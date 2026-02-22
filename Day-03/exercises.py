@@ -32,3 +32,64 @@ circumferences = 2 * pi *  radius
 print("Circle area : ", circle_area)
 print("Circumferences : ", circumferences)
 
+#String length comparison
+print(len("python") != len("dragon"))
+
+
+#Check 'on' in both words
+print('on' in 'python' and 'on' in 'dragon')
+
+
+#Check if jargon is in sentence
+sentence = "I hope this course is not full of jargon."
+print('jargon' in sentence)
+
+
+#Confirm 'on' exists in both
+print('on' in 'python' and 'on' in 'dragon')
+
+
+#Length conversion
+length_python = len("python")
+print(float(length_python))
+print(str(length_python))
+
+
+#Check if number is even
+num = int(input("Enter a number: "))
+print(num % 2 == 0)
+
+
+#Floor division comparison
+print(7 // 3 == int(2.7))
+
+
+#Type comparison
+print(type('10') == type(10))
+
+
+#Compare int('9.8') to 10 (this causes error, so handle safely)
+try:
+    print(int('9.8') == 10)
+except:
+    print("Cannot convert '9.8' to int directly")
+
+
+#Weekly earning calculator
+hours = float(input("Enter hours: "))
+rate = float(input("Enter rate per hour: "))
+pay = hours * rate
+print("Your weekly earning is", pay)
+
+
+#Seconds lived
+years = int(input("Enter number of years you have lived: "))
+seconds = years * 365 * 24 * 60 * 60
+print("You have lived for", seconds, "seconds.")
+
+
+#Power table
+print("1 1 1 1 1")
+for i in range(1, 6):
+    print(i, 1, i, i**2, i**3)
+
